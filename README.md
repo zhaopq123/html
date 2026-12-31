@@ -33,6 +33,12 @@ python -m http.server 8080
 - 文件名带日期（`_YYYY-MM-DD`），同一份东西改版就新增一个，不覆盖历史
 - 中文内容用 UTF-8 直写，不用 HTML 实体（Chrome 转 PDF 时不会拆字）
 
+## 自检
+
+```bash
+python -m unittest discover -s tests -v   # 校验每个页面为自足单文件、结构完整、README 清单同步
+```
+
 ## 许可
 
 MIT，见 [LICENSE](LICENSE)。
